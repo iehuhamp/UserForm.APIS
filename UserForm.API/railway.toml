@@ -1,0 +1,9 @@
+[build]
+builder = "NIXPACKS"
+buildCommand = "dotnet publish ./UserForm.API/UserForm.API.csproj -c Release -o out"
+
+[deploy]
+startCommand = "dotnet out/UserForm.API.dll"
+
+[variables]
+ASPNETCORE_ENVIRONMENT = "Production"
